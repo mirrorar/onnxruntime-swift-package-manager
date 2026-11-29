@@ -95,9 +95,9 @@ if let pod_archive_path = ProcessInfo.processInfo.environment["ORT_POD_LOCAL_PAT
     // ORT release
     package.targets.append(
        Target.binaryTarget(name: "onnxruntime",
-                           url: "https://download.onnxruntime.ai/pod-archive-onnxruntime-c-1.24.2.zip",
+                           url: "https://github.com/mirrorar/onnxruntime-swift-package-manager/releases/download/1.24.2-mirrorar.1/pod-archive-onnxruntime-c-1.24.2.zip",
                            // SHA256 checksum
-                           checksum: "f7100a992d2a8135168c8afd831e6a58b465349101982aa58b3e11d36e600b54")
+                           checksum: "09b1987fc42f2b6a54bdbdc49a0116e847b413f5886c9b656d7499ac3845bbaa")
     )
 }
 
@@ -107,8 +107,8 @@ if let ext_pod_archive_path = ProcessInfo.processInfo.environment["ORT_EXTENSION
     // ORT Extensions release
     package.targets.append(
         Target.binaryTarget(name: "onnxruntime_extensions",
-                            url: "https://download.onnxruntime.ai/pod-archive-onnxruntime-extensions-c-0.13.0.zip",
+                            url: "https://github.com/mirrorar/onnxruntime-swift-package-manager/releases/download/1.24.2-mirrorar.1/pod-archive-onnxruntime-extensions-c-0.13.0.zip",
                             // SHA256 checksum
-                            checksum: "346522d1171d4c99cb0908fa8e4e9330a4a6aad39cd83ce36eb654437b33e6b5")
+                            checksum: "86453d12c78d85e307d3688c71dfd36d21fb9b5a1305dd5b723651057f84b73c")
     )
 }

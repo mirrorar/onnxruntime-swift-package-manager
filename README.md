@@ -5,6 +5,28 @@ A light-weight repository for providing [Swift Package Manager (SPM)](https://ww
 
 SPM is the alternative to CocoaPods when desired platform to consume is mobile iOS.
 
+## This copy (MirrorAR's, not Microsoft's)
+
+Microsoft's `microsoft/onnxruntime-swift-package-manager` and its download host
+`download.onnxruntime.ai` stopped answering in November 2026, with no statement from Microsoft.
+This copy keeps the 1.24.2 package resolvable: its `Package.swift` takes the binaries from this
+repository's own release `1.24.2-mirrorar.1`, with the checksums pinned, and depends on nothing of
+Microsoft's hosting. It is kept as a backup.
+
+State of the other sources, checked 2026-12-21:
+
+| Source | State |
+|---|---|
+| `microsoft/onnxruntime-swift-package-manager` | Not found |
+| `download.onnxruntime.ai` | No answer; its storage address returns 404 |
+| CocoaPods `onnxruntime-c` (1.30.0) | Listed, but downloads from the dead host |
+| `microsoft/onnxruntime` GitHub releases (v1.32.0) | No iOS asset |
+| NuGet `Microsoft.ML.OnnxRuntime` 1.32.0 | Carries `runtimes/ios/native/onnxruntime.xcframework.zip`: the one official source left |
+
+**A newer version:** take the xcframework from the NuGet package (signed by Microsoft), check it,
+publish it as a release here named `<version>-mirrorar.1`, and point `Package.swift` and its
+checksum at it.
+
 ## Note
 
 The `objectivec/` directory is copied from the [ORT repo](https://github.com/microsoft/onnxruntime/tree/main/objectivec) and it's expected to match. It will be updated periodically/before release to merge new changes.
